@@ -24,4 +24,11 @@ Welcome to our GitHub learning community! Please add your introduction below fol
 - **Fun Fact:** 
 - **Date Added:** 
 
+### Dakshina Sayuri
+- **GitHub Username:** @kdDakshina
+- **Location:** Pannipitiya
+- **Background:** An IT Undergraduate from the University of Ruhuna
+- **Learning Goals:** Master Git workflows and collaborative development
+- **Fun Fact:** If you tolk with me,instasly you can be my friend 
+- **Date Added:** April 09,2026
 
